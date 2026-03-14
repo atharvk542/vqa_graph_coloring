@@ -1,0 +1,12 @@
+# Core Qiskit — pin these together, they are version-sensitive
+qiskit==1.2.4
+qiskit-aer==0.15.1
+qiskit-algorithms==0.3.1
+
+# Graph library
+networkx==3.3
+
+# Scientific stack
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.2
